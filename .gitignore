@@ -7,3 +7,6 @@ build/
 dist/
 reports/*.md
 !reports/.gitkeep
+
+# Graphify knowledge graph output
+graphify-out/
